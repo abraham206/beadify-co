@@ -20,8 +20,7 @@ import image17 from "../../assets/image18.jfif";
 import image18 from "../../assets/image19.jfif";
 import image19 from "../../assets/image20.jfif";
 
-// const WHATSAPP_NUMBER = "2349153608763";
-const WHATSAPP_NUMBER = "2348120856860";
+const WHATSAPP_NUMBER = "2349153608763";
 
 const products = [
   {
