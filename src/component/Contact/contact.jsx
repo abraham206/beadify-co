@@ -1,7 +1,7 @@
 import { useState } from "react";
 import "./contact.css";
 
-const WHATSAPP_NUMBER = "2348012345678";
+const WHATSAPP_NUMBER = "2349153608763";
 
 function Contact() {
   const [form, setForm] = useState({
@@ -79,30 +79,6 @@ ${form.message}
                 rel="noreferrer"
               >
                 Send us a message →
-              </a>
-            </div>
-          </div>
-
-          <div className="contact-detail">
-            <div className="contact-icon">✉</div>
-            <div>
-              <h3>Email</h3>
-              <p>For general enquiries</p>
-              <a href="mailto:yourbusiness@email.com">yourbusiness@email.com</a>
-            </div>
-          </div>
-
-          <div className="contact-detail">
-            <div className="contact-icon">◎</div>
-            <div>
-              <h3>Instagram</h3>
-              <p>Follow our latest designs</p>
-              <a
-                href="https://instagram.com/yourbusiness"
-                target="_blank"
-                rel="noreferrer"
-              >
-                Visit our Instagram →
               </a>
             </div>
           </div>
